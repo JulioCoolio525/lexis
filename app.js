@@ -1,6 +1,6 @@
 {
 // ---------- Config ----------
-const CFG = { url: "__SUPABASE_URL__", anon: "__SUPABASE_ANON__" };
+const CFG = { url: "https://jhqeagdfwtctzjvdfygv.supabase.co", anon: "sb_publishable_5rKm-UUaAUf3f6DaEDZDsA_8kXTFyR1" };
 
 const THEMES = [
   { id: "midnight", name: "Midnight", bg: "#0F1420", ink: "#F2EFE8", sub: "#9AA3B5", acc: "#E3B661", dark: true, serif: true },
@@ -124,7 +124,7 @@ const Sync = (() => {
   let key = LS.get("lexis.key", "");
   let status = "", busy = false, timer = null;
   const ready = () => key && !CFG.url.startsWith("__");
-  const H = () => ({ apikey: CFG.anon, Authorization: "Bearer " + CFG.anon, "x-lexis-key": key, "Content-Type": "application/json" });
+  const H = () => ({ apikey: CFG.anon, "x-lexis-key": key, "Content-Type": "application/json" });
   const setStatus = s => { status = s; const p = $("#syncpill"); if (p) p.innerHTML = s; };
 
   function snapshot() {
@@ -133,7 +133,7 @@ const Sync = (() => {
     for (const id of S.favorites) o["f:" + id] = { on: true };
     for (const id of S.learned) o["l:" + id] = { on: true };
     for (const w of S.custom) o["w:" + w.id] = w;
-    o["s:settings"] = { levels: [...S.levels].sort(), categories: [...S.categories].sort(), theme: S.theme };
+    if (S.settingsSet) o["s:settings"] = { levels: [...S.levels].sort(), categories: [...S.categories].sort(), theme: S.theme };
     o["x:stats"] = S.stats;
     return o;
   }
@@ -152,6 +152,7 @@ const Sync = (() => {
       const n = +id; S.custom = S.custom.filter(w => w.id !== n);
       if (!v.del) S.custom.unshift(v);
     } else if (kind === "s") {
+      S.settingsSet = true;
       if (Array.isArray(v.levels)) S.levels = v.levels;
       if (Array.isArray(v.categories)) S.categories = v.categories;
       if (v.theme) S.theme = v.theme;
@@ -533,9 +534,9 @@ document.addEventListener("click", e => {
     case "learned": toggleLearned(id); refreshSheet(id); break;
     case "open": openWord(id); break;
     case "deck": browse.deck = browse.deck === b.dataset.deck ? null : b.dataset.deck; browse.q = ""; render(); break;
-    case "cat": { const v = b.dataset.v; S.categories = S.categories.includes(v) ? S.categories.filter(x => x !== v) : [...S.categories, v]; feed.list = feed.list.slice(0, feed.i + 1); save(); render(); break; }
-    case "level": { const v = b.dataset.v; let l = S.levels.includes(v) ? S.levels.filter(x => x !== v) : [...S.levels, v]; S.levels = l.length ? l : [v]; feed.list = feed.list.slice(0, feed.i + 1); save(); render(); break; }
-    case "theme": S.theme = b.dataset.v; applyTheme(); save(); render(); break;
+    case "cat": { const v = b.dataset.v; S.settingsSet = true; S.categories = S.categories.includes(v) ? S.categories.filter(x => x !== v) : [...S.categories, v]; feed.list = feed.list.slice(0, feed.i + 1); save(); render(); break; }
+    case "level": { const v = b.dataset.v; S.settingsSet = true; let l = S.levels.includes(v) ? S.levels.filter(x => x !== v) : [...S.levels, v]; S.levels = l.length ? l : [v]; feed.list = feed.list.slice(0, feed.i + 1); save(); render(); break; }
+    case "theme": S.settingsSet = true; S.theme = b.dataset.v; applyTheme(); save(); render(); break;
     case "savekey": Sync.setKey($("#pass").value); toast("Passphrase saved. Syncing…"); break;
     case "syncnow": Sync.run().then(() => view === "settings" && render()); break;
     case "workout": startSession(build(dailyPlan(), b.dataset.src), "Daily workout"); break;

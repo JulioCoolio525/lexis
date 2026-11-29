@@ -1,0 +1,1696 @@
+{
+ "principles": [
+  {
+   "id": "actions",
+   "source": "After Joseph Williams, Style",
+   "title": "Put actions in verbs",
+   "summary": "Readers understand a sentence fastest when its key actions are verbs, not abstract nouns. 'Conduct an analysis' hides the verb 'analyze.'"
+  },
+  {
+   "id": "characters",
+   "source": "After Joseph Williams, Style",
+   "title": "Make the doers the subjects",
+   "summary": "Put the people or things doing the action at the front as grammatical subjects. Vague passives and abstract subjects make readers hunt for who did what."
+  },
+  {
+   "id": "old-new",
+   "source": "After Joseph Williams, Style",
+   "title": "Old information first, new information last",
+   "summary": "Start a sentence with something the reader already knows from the previous one, and end with what's new. Each sentence then hands off smoothly to the next."
+  },
+  {
+   "id": "topics",
+   "source": "After Joseph Williams, Style",
+   "title": "Keep a consistent topic",
+   "summary": "Across a passage, keep the same character or idea in subject position so the reader can track what the passage is about."
+  },
+  {
+   "id": "stress",
+   "source": "After Joseph Williams, Style",
+   "title": "End on what matters",
+   "summary": "The end of a sentence is its stress position. Put your most important or newest point there, not a qualifier or a source."
+  },
+  {
+   "id": "verb-early",
+   "source": "After Joseph Williams, Style",
+   "title": "Get to the subject and verb fast",
+   "summary": "Long introductory clauses and long subjects make readers hold too much in mind before they learn what the sentence is doing."
+  },
+  {
+   "id": "concision",
+   "source": "After Joseph Williams, Style",
+   "title": "Cut what readers don't need",
+   "summary": "Delete redundant pairs ('full and complete'), obvious modifiers, empty phrases ('at this point in time'), and stacked hedges."
+  },
+  {
+   "id": "parallel",
+   "source": "After Joseph Williams, Style",
+   "title": "Keep series parallel",
+   "summary": "Items in a list or series should share a grammatical form, so the reader sees them as equal parts."
+  },
+  {
+   "id": "curse",
+   "source": "After Steven Pinker, The Sense of Style",
+   "title": "Beware the curse of knowledge",
+   "summary": "Experts forget what it's like not to know their jargon. Translate abbreviations and insider terms, and use concrete examples for your actual reader."
+  },
+  {
+   "id": "classic",
+   "source": "After Steven Pinker, The Sense of Style",
+   "title": "Show, don't narrate the writing",
+   "summary": "Write as if pointing the reader to something they can see. Skip commentary about the memo itself ('In this memo I will attempt to...') and needless hedges."
+  },
+  {
+   "id": "zombie",
+   "source": "After Steven Pinker, The Sense of Style",
+   "title": "Prefer concrete words to zombie nouns",
+   "summary": "Abstract words like 'level,' 'process,' 'approach,' and 'area' drain meaning. Say what actually happened, to whom."
+  },
+  {
+   "id": "answer-first",
+   "source": "After Barbara Minto, The Pyramid Principle",
+   "title": "Lead with the answer",
+   "summary": "Put your main conclusion first, then the support. Busy readers decide how far to read based on the first sentence."
+  },
+  {
+   "id": "grouping",
+   "source": "After Barbara Minto, The Pyramid Principle",
+   "title": "Group and summarize",
+   "summary": "Organize support into a few groups that don't overlap and together cover the issue, and give each group a takeaway."
+  },
+  {
+   "id": "scq",
+   "source": "After Barbara Minto, The Pyramid Principle",
+   "title": "Situation, complication, question",
+   "summary": "Open by stating what the reader already accepts, what changed or went wrong, and the question that raises. Your answer comes next."
+  },
+  {
+   "id": "next-question",
+   "source": "After Barbara Minto, The Pyramid Principle",
+   "title": "Each point raises one question",
+   "summary": "Every statement should prompt a single question in the reader's mind ('why?' or 'how?'), and the next level of your argument should answer it."
+  },
+  {
+   "id": "value",
+   "source": "After Larry McEnerney, The Craft of Writing Effectively",
+   "title": "Write for value, not to explain",
+   "summary": "Writing matters only if it changes how specific readers think about something they care about. Explaining what you know is not enough."
+  },
+  {
+   "id": "instability",
+   "source": "After Larry McEnerney, The Craft of Writing Effectively",
+   "title": "Open with a problem",
+   "summary": "Readers engage when they see tension: an inconsistency, a risk, a cost. Words like 'but,' 'however,' and 'despite' signal that something is unstable."
+  },
+  {
+   "id": "reader-not-writer",
+   "source": "After Larry McEnerney, The Craft of Writing Effectively",
+   "title": "The reader's gain, not your effort",
+   "summary": "Readers don't care how long you worked. State what they get from your work."
+  },
+  {
+   "id": "promise",
+   "source": "After Patrick Winston, How to Speak",
+   "title": "Start with a promise",
+   "summary": "Open a talk by telling the audience what they will know or be able to do by the end."
+  },
+  {
+   "id": "contributions",
+   "source": "After Patrick Winston, How to Speak",
+   "title": "End on your contributions",
+   "summary": "Finish by restating what you showed. A final slide that says only 'Thank you' or 'Questions?' wastes the most visible moment."
+  },
+  {
+   "id": "rules-myths",
+   "source": "After Anne Curzan and Bryan Garner",
+   "title": "Rules, conventions, and myths",
+   "summary": "Some 'rules' are real grammar, some are conventions of formal writing, and some are myths. Strong writers know which is which and break only the myths."
+  },
+  {
+   "id": "roots",
+   "source": "After Kevin Flanigan and Norman Lewis",
+   "title": "Decode words by their parts",
+   "summary": "Most advanced English vocabulary is built from Greek and Latin parts. Knowing common roots lets you work out words you've never seen."
+  }
+ ],
+ "clarity": [
+  {
+   "id": "c01",
+   "principle": "actions",
+   "murky": "The committee conducted an evaluation of the proposal and made a determination that it lacked sufficient detail.",
+   "options": [
+    "The committee evaluated the proposal and decided it lacked detail.",
+    "An evaluation of the proposal was conducted by the committee, and a determination of insufficient detail was made.",
+    "The committee rejected the proposal outright."
+   ],
+   "why": "'Conducted an evaluation' and 'made a determination' bury the real actions. The verbs 'evaluated' and 'decided' carry them. The third option changes the meaning."
+  },
+  {
+   "id": "c02",
+   "principle": "characters",
+   "murky": "There was a reduction in the company's leverage as a result of the repayment of the term loan.",
+   "options": [
+    "The company reduced its leverage by repaying the term loan.",
+    "A reduction in leverage occurred for the company due to term loan repayment.",
+    "The company's leverage rose after it repaid the term loan."
+   ],
+   "why": "The doer (the company) was hidden and its actions were nouns. Making the company the subject and 'reduced' and 'repaying' the verbs fixes both."
+  },
+  {
+   "id": "c03",
+   "principle": "actions",
+   "murky": "Our recommendation is that the client give consideration to a refinancing of its revolver.",
+   "options": [
+    "We recommend that the client consider refinancing its revolver.",
+    "It is recommended that consideration be given to revolver refinancing.",
+    "We recommend the client refinance its revolver immediately, whatever the cost."
+   ],
+   "why": "'Recommendation,' 'consideration,' and 'refinancing' are all disguised verbs. The last option adds claims the original never made."
+  },
+  {
+   "id": "c04",
+   "principle": "verb-early",
+   "murky": "Because of the fact that interest rates, which had been rising steadily for most of the prior eighteen months, began to fall in the third quarter, the company decided to refinance.",
+   "options": [
+    "The company decided to refinance when rates began to fall in the third quarter, after eighteen months of steady increases.",
+    "Due to the fact that rates fell in Q3 after rising, which they had done for eighteen months, refinancing was decided on.",
+    "The company refinanced because rates kept rising."
+   ],
+   "why": "The original makes you hold a long clause before you learn who did what. Leading with the subject and verb removes that load."
+  },
+  {
+   "id": "c05",
+   "principle": "concision",
+   "murky": "In my personal opinion, I think that the final outcome will basically depend on the end results of the diligence process.",
+   "options": [
+    "I think the outcome will depend on what diligence finds.",
+    "It is my personal belief that the final outcome basically depends on diligence end results.",
+    "The outcome will depend on luck."
+   ],
+   "why": "'Personal opinion' repeats 'I think,' 'final outcome' and 'end results' are redundant, and 'basically' adds nothing."
+  },
+  {
+   "id": "c06",
+   "principle": "concision",
+   "murky": "Each and every analyst must completely finish the model prior to the time of the meeting.",
+   "options": [
+    "Every analyst must finish the model before the meeting.",
+    "Each analyst must completely and fully finish the model before the meeting time.",
+    "Analysts may finish the model after the meeting."
+   ],
+   "why": "'Each and every,' 'completely finish,' and 'prior to the time of' are padded versions of simple words."
+  },
+  {
+   "id": "c07",
+   "principle": "old-new",
+   "murky": "The sponsor's model assumes 8 percent annual revenue growth. A historical average of 3 percent makes that assumption hard to defend.",
+   "options": [
+    "The sponsor's model assumes 8 percent annual revenue growth. That assumption is hard to defend, since the company has averaged 3 percent.",
+    "The sponsor's model assumes 8 percent annual revenue growth. A historical average, which is 3 percent, makes the assumption, an aggressive one, hard to defend.",
+    "The sponsor's model assumes 3 percent growth, which is easy to defend."
+   ],
+   "why": "The second sentence should open with what the reader just saw ('that assumption') and end with the new fact (the 3 percent history)."
+  },
+  {
+   "id": "c08",
+   "principle": "stress",
+   "murky": "Lenders will demand a higher spread if leverage exceeds five times, based on our conversations.",
+   "options": [
+    "Based on our conversations, lenders will demand a higher spread if leverage exceeds five times.",
+    "Lenders, based on conversations, if leverage exceeds five times, will demand a higher spread.",
+    "Lenders will accept any level of leverage."
+   ],
+   "why": "The original ends on its source, the least important part. Moving the source forward lets the sentence end on the key condition."
+  },
+  {
+   "id": "c09",
+   "principle": "curse",
+   "murky": "Post-close, the TLB's MFN sunsets after 12 months, so incremental pari debt gets cheaper to raise.",
+   "options": [
+    "A year after the deal closes, the term loan's lenders lose their protection against cheaper new debt ranked equally with theirs, so the company can borrow more cheaply.",
+    "Post-closing, the MFN on the TLB expires after 12 months, allowing more incremental pari passu debt.",
+    "After closing, the company can never borrow again."
+   ],
+   "why": "For a newcomer, every abbreviation is a wall. The best version translates each term into what it means for the company.",
+   "context": "Rewrite this for a first-year member of your finance club."
+  },
+  {
+   "id": "c10",
+   "principle": "classic",
+   "murky": "In this memo, I will first attempt to explain why I believe that the target's margins may possibly be unsustainable.",
+   "options": [
+    "The target's margins look unsustainable, for three reasons.",
+    "This memo will attempt to discuss the possibility that the target's margins could perhaps be unsustainable.",
+    "The target has the strongest margins in its industry."
+   ],
+   "why": "The original narrates the memo and stacks hedges ('attempt,' 'believe,' 'may possibly'). State the claim and get on with it."
+  },
+  {
+   "id": "c11",
+   "principle": "topics",
+   "murky": "The client generates strong cash flow. Covenant headroom is wide for the client. Banks have been eager to lend to it.",
+   "options": [
+    "The client generates strong cash flow, has wide covenant headroom, and attracts eager lenders.",
+    "Strong cash flow is generated by the client. Wide headroom exists. Banks are eager.",
+    "The client has weak cash flow but eager lenders."
+   ],
+   "why": "The passage is about the client, so keep the client as the subject throughout instead of switching to 'headroom' and 'banks.'"
+  },
+  {
+   "id": "c12",
+   "principle": "characters",
+   "murky": "Mistakes were made in the preparation of the model.",
+   "options": [
+    "We made mistakes in preparing the model.",
+    "The preparation of the model involved some mistakes.",
+    "No mistakes were made in the model."
+   ],
+   "why": "The passive hides who is responsible. Owning the action is clearer and more credible."
+  },
+  {
+   "id": "c13",
+   "principle": "concision",
+   "murky": "We need a full and complete list of any and all risks associated with the transaction.",
+   "options": [
+    "We need a complete list of the deal's risks.",
+    "We need a full, complete, and thorough list of all risks associated with the transaction.",
+    "We need a short list of the main upsides."
+   ],
+   "why": "'Full and complete' and 'any and all' are redundant pairs. One word of each does the job."
+  },
+  {
+   "id": "c14",
+   "principle": "actions",
+   "murky": "The implementation of the new pricing grid will lead to an improvement in margins.",
+   "options": [
+    "The new pricing grid will improve margins.",
+    "Margins will see improvement through implementation of the new pricing grid.",
+    "The new pricing grid will hurt margins."
+   ],
+   "why": "'Implementation' and 'improvement' hide the action. The grid improves margins."
+  },
+  {
+   "id": "c15",
+   "principle": "zombie",
+   "murky": "The company has experienced challenges at the operational level in the area of supply chain management.",
+   "options": [
+    "The company is struggling to manage its supply chain.",
+    "Operational-level challenges have been experienced in the supply chain management area.",
+    "The company has an excellent supply chain."
+   ],
+   "why": "'At the operational level' and 'in the area of' are zombie phrases that add words without meaning."
+  },
+  {
+   "id": "c16",
+   "principle": "verb-early",
+   "murky": "The decision by the board to reject the second offer from the sponsor despite its higher price surprised investors.",
+   "options": [
+    "The board surprised investors by rejecting the sponsor's second, higher offer.",
+    "Investor surprise resulted from the board's rejection decision regarding the sponsor's second offer.",
+    "The board accepted the sponsor's second offer."
+   ],
+   "why": "The original subject is eighteen words long before the verb arrives. Making 'the board' the subject gets to the action at once."
+  },
+  {
+   "id": "c17",
+   "principle": "concision",
+   "murky": "It would seem that there may be some indication that demand could potentially be softening.",
+   "options": [
+    "Demand appears to be softening.",
+    "There seems to be some possible indication that demand may be softening somewhat.",
+    "Demand is collapsing."
+   ],
+   "why": "One hedge is honest; four make you sound evasive. Keep the uncertainty, lose the fog."
+  },
+  {
+   "id": "c18",
+   "principle": "reader-not-writer",
+   "murky": "I spent three days analyzing the comps, and I found that the target trades at a discount.",
+   "options": [
+    "The target trades at a discount to comparable companies.",
+    "After three days of comps analysis, I discovered that a discount exists.",
+    "The target trades at a premium to comparable companies."
+   ],
+   "why": "Your reader wants the finding, not the story of your effort."
+  },
+  {
+   "id": "c19",
+   "principle": "old-new",
+   "murky": "Covenant breaches can trigger cross-defaults. Acceleration of all of the company's debt can follow from cross-defaults.",
+   "options": [
+    "Covenant breaches can trigger cross-defaults. Cross-defaults, in turn, can accelerate all of the company's debt.",
+    "Covenant breaches can trigger cross-defaults. Acceleration, from cross-defaults, of all company debt can follow.",
+    "Covenant breaches never affect other debt."
+   ],
+   "why": "Start the second sentence with 'cross-defaults,' the idea the reader just met, and end with the new and alarming part."
+  },
+  {
+   "id": "c20",
+   "principle": "stress",
+   "murky": "Leverage is the biggest risk in this deal, at least as far as I can tell.",
+   "options": [
+    "As far as I can tell, the biggest risk in this deal is leverage.",
+    "Leverage, as far as I can tell at least, is this deal's biggest risk.",
+    "Leverage is not a risk in this deal."
+   ],
+   "why": "Ending on 'leverage' puts the key word in the stress position instead of a trailing qualifier."
+  },
+  {
+   "id": "c21",
+   "principle": "curse",
+   "murky": "TAM is $40B growing at a 15% CAGR, and LTV/CAC is about 3x.",
+   "options": [
+    "The company sells into a $40 billion market growing about 15 percent a year, and each customer is worth about three times what it costs to win.",
+    "The TAM is forty billion with a fifteen percent CAGR and three-times LTV to CAC.",
+    "The company is worth $40 billion."
+   ],
+   "why": "Spelling out the acronyms turns a string of jargon into a picture your reader can actually hold.",
+   "context": "Rewrite this for a relative who asked what startup your club is evaluating."
+  },
+  {
+   "id": "c22",
+   "principle": "actions",
+   "murky": "The failure of the borrower to provide timely delivery of its financial statements constitutes a default.",
+   "options": [
+    "If the borrower fails to deliver its financial statements on time, it defaults.",
+    "Failure by the borrower to timely provide delivery of financial statements constitutes a default event.",
+    "The borrower can deliver its financial statements whenever it likes."
+   ],
+   "why": "'Failure,' 'provide delivery,' and 'constitutes' wrap a simple condition in nouns."
+  },
+  {
+   "id": "c23",
+   "principle": "concision",
+   "murky": "At this point in time, we are currently in the process of reviewing the draft.",
+   "options": [
+    "We are reviewing the draft.",
+    "Currently, at this time, we are in the process of reviewing the draft.",
+    "We have finished the draft."
+   ],
+   "why": "'At this point in time,' 'currently,' and 'in the process of' all say 'now.' The verb tense already does."
+  },
+  {
+   "id": "c24",
+   "principle": "verb-early",
+   "murky": "What the client wants to know, and this is something we've discussed at length internally, is whether the refinancing makes sense.",
+   "options": [
+    "The client wants to know whether the refinancing makes sense.",
+    "What the client wants to know, as discussed internally at length, is if refinancing makes sense.",
+    "The client has decided not to refinance."
+   ],
+   "why": "The interruption delays the point and adds nothing the reader needs."
+  },
+  {
+   "id": "c25",
+   "principle": "classic",
+   "murky": "It is important to note that the pension deficit is a significant consideration.",
+   "options": [
+    "The pension deficit is significant.",
+    "It should be noted that the pension deficit is an important consideration to note.",
+    "The pension deficit can be ignored."
+   ],
+   "why": "'It is important to note that' tells readers something matters instead of showing them."
+  },
+  {
+   "id": "c26",
+   "principle": "actions",
+   "murky": "The board reached an agreement on the terms after a lengthy discussion of the issues.",
+   "options": [
+    "After a long discussion, the board agreed on the terms.",
+    "An agreement on the terms was reached by the board after lengthy issue discussion.",
+    "The board could not agree on the terms."
+   ],
+   "why": "'Reached an agreement' is 'agreed' in disguise."
+  },
+  {
+   "id": "c27",
+   "principle": "concision",
+   "murky": "The proposal is not without merit, and the risks are not insignificant.",
+   "options": [
+    "The proposal has merit, and the risks are significant.",
+    "The proposal is not lacking in merit, and the risks are not small.",
+    "The proposal has no merit and no risks."
+   ],
+   "why": "Double negatives make readers do arithmetic. In a memo, say it positively."
+  },
+  {
+   "id": "c28",
+   "principle": "parallel",
+   "murky": "The analyst was asked to update the model, for checking the comps, and a draft of the memo.",
+   "options": [
+    "The analyst was asked to update the model, check the comps, and draft the memo.",
+    "The analyst was asked to update the model, checking the comps, and drafting the memo.",
+    "The analyst was asked to skip the model and the memo."
+   ],
+   "why": "Three tasks, three different grammatical forms. Making them all verbs shows they're equal."
+  },
+  {
+   "id": "c29",
+   "principle": "stress",
+   "murky": "A 2 percent rise in the default rate would wipe out the fund's entire return, our model shows.",
+   "options": [
+    "Our model shows that a 2 percent rise in the default rate would wipe out the fund's entire return.",
+    "A 2 percent default rate rise, our model shows, would wipe out entire fund returns.",
+    "Our model shows defaults don't affect returns."
+   ],
+   "why": "End on the striking consequence, not on 'our model shows.'"
+  },
+  {
+   "id": "c30",
+   "principle": "zombie",
+   "murky": "We need to take a more proactive approach with respect to the process of client engagement.",
+   "options": [
+    "We need to contact clients before they contact us.",
+    "A more proactive approach regarding the client engagement process is needed.",
+    "We should stop contacting clients."
+   ],
+   "why": "'Proactive approach' and 'process of client engagement' are abstractions. Say what you'll actually do."
+  }
+ ],
+ "structure": [
+  {
+   "id": "s01",
+   "principle": "answer-first",
+   "scenario": "Your MD asked whether the client can afford a $200 million acquisition. You found: leverage would rise to 3.8x against a 4.5x covenant, cash flow covers the new interest twice over, and the target's margins are lower than the client's.",
+   "question": "What should your reply open with?",
+   "options": [
+    "Yes: the client can fund the $200 million deal and stay within its covenants, though the target will dilute margins.",
+    "I looked at the client's leverage, cash flow, and the target's margins, and here is what I found.",
+    "The target's margins are lower than the client's, which is worth noting."
+   ],
+   "why": "Answer the question you were asked in the first line, then support it. The MD may read only that line."
+  },
+  {
+   "id": "s02",
+   "principle": "scq",
+   "scenario": "You're writing to a client CFO about refinancing. Their revolver matures next June, and banks have tightened terms since they last refinanced.",
+   "question": "Which opening works best?",
+   "options": [
+    "Your revolver matures next June, and banks have tightened terms since you last refinanced. The question is when to go to market: we recommend January.",
+    "We have reviewed the history of your credit facilities since 2019, starting with the original revolver.",
+    "We recommend refinancing."
+   ],
+   "why": "Situation (matures in June), complication (tighter terms), question (when?), answer (January). The bare recommendation gives the reader no reason to care."
+  },
+  {
+   "id": "s03",
+   "principle": "grouping",
+   "scenario": "Your notes on the deal's risks: high leverage, 40 percent of sales to one customer, cov-lite terms, the top customer's contract is up for renewal next year.",
+   "question": "Which structure is best for the risk section?",
+   "options": [
+    "Two groups: financial risk (high leverage, cov-lite terms) and customer risk (concentration, upcoming renewal).",
+    "Four separate bullets in the order you noticed them.",
+    "Two groups: risks, and other risks."
+   ],
+   "why": "Grouping overlapping points under clear, non-overlapping headings lets the reader see the shape of the problem at a glance."
+  },
+  {
+   "id": "s04",
+   "principle": "instability",
+   "scenario": "You're writing a memo about the target's inventory, which has grown twice as fast as sales for three years.",
+   "question": "Which first sentence makes the committee keep reading?",
+   "options": [
+    "The target's inventory has grown twice as fast as sales for three years, which points to either obsolete stock or channel stuffing.",
+    "Inventory is an important component of the target's working capital.",
+    "This memo discusses the target's inventory."
+   ],
+   "why": "The first option shows an inconsistency with a cost attached. The others state things the reader already knows."
+  },
+  {
+   "id": "s05",
+   "principle": "reader-not-writer",
+   "scenario": "You're summarizing a bond idea for an investment committee.",
+   "question": "Which opening is strongest?",
+   "options": [
+    "Buying the bonds at 82 offers a 14 percent yield, with first-lien collateral protecting the downside.",
+    "I've spent the past two weeks researching this company's bonds.",
+    "This company has a long and interesting history."
+   ],
+   "why": "The committee cares about what they'd earn and what protects them, not how long you worked."
+  },
+  {
+   "id": "s06",
+   "principle": "promise",
+   "scenario": "You have five minutes to pitch a startup at your venture fund's weekly meeting.",
+   "question": "What should your first line be?",
+   "options": [
+    "In five minutes you'll know why this company can triple revenue without raising more capital, and the one risk that could stop it.",
+    "Thanks so much for having me, I'm really excited to be here.",
+    "Let me start with some background on the founding team."
+   ],
+   "why": "Promise the audience what they'll know by the end, so they know why to pay attention."
+  },
+  {
+   "id": "s07",
+   "principle": "contributions",
+   "scenario": "You're finishing the same pitch.",
+   "question": "What should the last slide show?",
+   "options": [
+    "The three reasons to invest and the key risk, restated in one line each.",
+    "'Thank you! Questions?'",
+    "The company's logo."
+   ],
+   "why": "The last slide stays up during Q&A. Make it the summary of what you showed."
+  },
+  {
+   "id": "s08",
+   "principle": "answer-first",
+   "scenario": "You need your MD to approve switching the revenue build to a bottoms-up approach before a 3 p.m. deadline.",
+   "question": "Which email subject line is best?",
+   "options": [
+    "Approval needed by 3 p.m.: switch revenue build to bottoms-up?",
+    "Model",
+    "Quick question"
+   ],
+   "why": "The subject line should say what you need and by when, so the reader can act without opening the email."
+  },
+  {
+   "id": "s09",
+   "principle": "grouping",
+   "scenario": "You're recommending a stock to your investing club.",
+   "question": "Which structure is clearest?",
+   "options": [
+    "Recommend buying, for three reasons: it's cheap versus peers, margins are improving, and a catalyst arrives in the second quarter.",
+    "Peers trade at 10x. The company trades at 7x. Therefore it is cheap. Margins rose last year. Therefore they are improving. Therefore we should buy.",
+    "Here is everything I learned about the company, in chronological order."
+   ],
+   "why": "State the point, then group the reasons under it. A long chain of 'therefores' makes the reader wait for the conclusion."
+  },
+  {
+   "id": "s10",
+   "principle": "answer-first",
+   "scenario": "Your MD messages: 'Are we good to send the deck?' Page 7 has stale comps that you're fixing.",
+   "question": "Best reply?",
+   "options": [
+    "Not yet: the page 7 comps are stale. Fixing now, ready by 4.",
+    "So I was going through the deck and noticed a few things on some of the pages...",
+    "Yes."
+   ],
+   "why": "Answer, reason, next step. The last option is fast but wrong."
+  },
+  {
+   "id": "s11",
+   "principle": "value",
+   "scenario": "You're writing a sourcing memo on dental practice software for your venture fund.",
+   "question": "Which opening adds the most value?",
+   "options": [
+    "Most investors assume dental software is saturated, but three of the five largest practice groups still schedule on paper.",
+    "Vertical software is software built for one specific industry.",
+    "Dental practices are businesses that provide dental care to patients."
+   ],
+   "why": "Value comes from changing what readers believe. Definitions they already know waste their attention."
+  },
+  {
+   "id": "s12",
+   "principle": "grouping",
+   "scenario": "You're titling a slide that shows margins rising as a new plant ramps up.",
+   "question": "Which slide title is best?",
+   "options": [
+    "Margins expand 300 bp as the new plant ramps",
+    "Margin Analysis",
+    "Margins"
+   ],
+   "why": "Titles should state the takeaway. A reader skimming only the titles should get the whole argument."
+  },
+  {
+   "id": "s13",
+   "principle": "next-question",
+   "scenario": "Your memo's first sentence is: 'We should refinance the revolver now.'",
+   "question": "What should the next part answer?",
+   "options": [
+    "Why now: rates have fallen and the current facility's terms tighten next year.",
+    "Who on the team worked on the analysis.",
+    "The history of the revolver since 2015."
+   ],
+   "why": "A recommendation raises one question in the reader's mind, here 'why now?' The next level of the memo should answer exactly that."
+  },
+  {
+   "id": "s14",
+   "principle": "instability",
+   "scenario": "You want the committee to approve an early refinancing.",
+   "question": "Which framing is most likely to get action?",
+   "options": [
+    "If we wait past March, refinancing will likely cost about 50 basis points more, roughly $2 million a year.",
+    "Refinancing is something we may want to consider at some point.",
+    "Interest rates are an interesting topic to watch."
+   ],
+   "why": "Name the cost of doing nothing in the reader's own terms. Without a cost, there's no reason to act."
+  }
+ ],
+ "usage": [
+  {
+   "id": "u01",
+   "claim": "Never end a sentence with a preposition.",
+   "verdict": "myth",
+   "explanation": "English has always allowed 'What are you looking at?' The rule was imported from Latin in the 1600s and 1700s. Forcing the preposition forward often sounds stiff."
+  },
+  {
+   "id": "u02",
+   "claim": "Never split an infinitive.",
+   "verdict": "myth",
+   "explanation": "'To boldly go' is fine. The rule came from grammarians modeling English on Latin, where an infinitive is one word. Split it when the sentence reads better."
+  },
+  {
+   "id": "u03",
+   "claim": "Don't start a sentence with 'And' or 'But.'",
+   "verdict": "myth",
+   "explanation": "Good writers have done it for centuries. Teachers discourage it to prevent fragments, but it's standard and often effective."
+  },
+  {
+   "id": "u04",
+   "claim": "Use 'fewer' with things you count and 'less' with amounts.",
+   "verdict": "convention",
+   "explanation": "Expected in formal writing ('fewer defaults,' 'less risk'). Using 'less' with countables is old and common in speech, but editors will flag it."
+  },
+  {
+   "id": "u05",
+   "claim": "'Its' is possessive; 'it's' means 'it is' or 'it has.'",
+   "verdict": "rule",
+   "explanation": "A fixed spelling distinction. Mixing them up is read as an error, not a style choice."
+  },
+  {
+   "id": "u06",
+   "claim": "Use 'that' for restrictive clauses and 'which' for nonrestrictive ones.",
+   "verdict": "convention",
+   "explanation": "A mostly American editorial convention: 'the loan that matures in 2029' versus 'the loan, which matures in 2029.' British writers often use restrictive 'which.'"
+  },
+  {
+   "id": "u07",
+   "claim": "'They' can never refer to one person.",
+   "verdict": "myth",
+   "explanation": "Singular 'they' for an unknown person goes back centuries, and major style guides now accept it in many contexts."
+  },
+  {
+   "id": "u08",
+   "claim": "'Data' must always take a plural verb.",
+   "verdict": "convention",
+   "explanation": "Many scientists keep 'the data are'; most business writing treats data as a mass noun, 'the data shows.' Pick one and stay consistent."
+  },
+  {
+   "id": "u09",
+   "claim": "Never use the passive voice.",
+   "verdict": "myth",
+   "explanation": "Passive is useful when the doer is unknown or unimportant: 'The bonds were priced at par.' The problem is passive that hides who is responsible."
+  },
+  {
+   "id": "u10",
+   "claim": "A verb must agree with its subject in number.",
+   "verdict": "rule",
+   "explanation": "'The list of risks is long,' not 'are long.' The verb agrees with 'list,' not 'risks.'"
+  },
+  {
+   "id": "u11",
+   "claim": "'Is comprised of' is wrong; the whole comprises the parts.",
+   "verdict": "convention",
+   "explanation": "Careful editors keep 'the board comprises nine directors.' 'Is comprised of' is common but still flagged in formal writing; 'consists of' is the safe choice."
+  },
+  {
+   "id": "u12",
+   "claim": "'Begs the question' means 'raises the question.'",
+   "verdict": "convention",
+   "explanation": "Traditionally it names circular reasoning. The 'raises' sense is now common, but some readers will judge it. In formal writing, write 'raises the question.'"
+  },
+  {
+   "id": "u13",
+   "claim": "'Literally' can never be used as an intensifier.",
+   "verdict": "myth",
+   "explanation": "Writers have used intensifying 'literally' for centuries. It's informal rather than wrong, but it draws attention in professional writing."
+  },
+  {
+   "id": "u14",
+   "claim": "Don't use 'impact' as a verb.",
+   "verdict": "convention",
+   "explanation": "Dictionaries accept it and business uses it constantly, but some editors and older readers still prefer 'affect.'"
+  },
+  {
+   "id": "u15",
+   "claim": "Double negatives are illogical.",
+   "verdict": "myth",
+   "explanation": "Many languages and English dialects use double negatives for emphasis, and they aren't illogical. In standard formal English, though, avoid them."
+  },
+  {
+   "id": "u16",
+   "claim": "In American English, commas and periods go inside closing quotation marks.",
+   "verdict": "convention",
+   "explanation": "That's the American convention. British style puts them outside unless they belong to the quoted material."
+  },
+  {
+   "id": "u17",
+   "claim": "Use 'whom' when it's the object.",
+   "verdict": "convention",
+   "explanation": "Formal writing still expects 'to whom' and 'whom we hired.' In speech, 'who' is standard. Use 'whom' after prepositions in memos."
+  },
+  {
+   "id": "u18",
+   "claim": "'Irregardless' isn't a real word.",
+   "verdict": "convention",
+   "explanation": "It appears in dictionaries and has been used for a century, but it's labeled nonstandard. Use 'regardless.'"
+  },
+  {
+   "id": "u19",
+   "claim": "'Decimate' can only mean 'destroy one in ten.'",
+   "verdict": "myth",
+   "explanation": "That sense is long obsolete. 'Destroy a large part of' is standard English."
+  },
+  {
+   "id": "u20",
+   "claim": "Never use contractions in professional writing.",
+   "verdict": "convention",
+   "explanation": "Many style guides now accept contractions for a natural tone. Legal documents and very formal writing still avoid them."
+  },
+  {
+   "id": "u21",
+   "claim": "Never use 'I' or 'we' in formal writing.",
+   "verdict": "myth",
+   "explanation": "Scientists and business writers use 'I' and 'we' to make claims plainly. Avoiding them often produces evasive passives."
+  },
+  {
+   "id": "u22",
+   "claim": "'Between' is only for two things; use 'among' for more.",
+   "verdict": "myth",
+   "explanation": "'Between' is fine for more than two when each relationship is separate: 'a treaty between three countries.'"
+  },
+  {
+   "id": "u23",
+   "claim": "'Affect' is usually the verb and 'effect' the noun.",
+   "verdict": "rule",
+   "explanation": "True in most cases. The exceptions: 'effect' as a verb means 'bring about' ('effect change'), and 'affect' is a noun in psychology."
+  },
+  {
+   "id": "u24",
+   "claim": "Don't use 'hopefully' to mean 'it is hoped.'",
+   "verdict": "myth",
+   "explanation": "Sentence adverbs like 'frankly' and 'hopefully' are standard. The AP stylebook dropped its objection in 2012."
+  },
+  {
+   "id": "u25",
+   "claim": "Always use the serial (Oxford) comma.",
+   "verdict": "convention",
+   "explanation": "Chicago style requires it; AP style usually omits it. A missing serial comma in a labor law helped decide a Maine overtime case that settled for $5 million."
+  },
+  {
+   "id": "u26",
+   "claim": "'A lot' is two words.",
+   "verdict": "rule",
+   "explanation": "'Alot' is a misspelling. 'Allot' is a different word meaning 'distribute.'"
+  },
+  {
+   "id": "u27",
+   "claim": "Never use 'less than' with money or time.",
+   "verdict": "myth",
+   "explanation": "We say 'less than $10 million' and 'less than three years' because money and time are treated as amounts, not countable items."
+  },
+  {
+   "id": "u28",
+   "claim": "Never write a sentence fragment.",
+   "verdict": "convention",
+   "explanation": "Accidental fragments are errors. Deliberate ones add punch in persuasive or informal writing. Keep them rare in memos."
+  }
+ ],
+ "roots": [
+  {
+   "id": "r01",
+   "word": "benevolent",
+   "parts": [
+    {
+     "p": "bene",
+     "m": "well"
+    },
+    {
+     "p": "vol",
+     "m": "wish"
+    }
+   ],
+   "meaning": "Wishing others well; kind",
+   "distractors": [
+    "Speaking well of oneself",
+    "Living a long time",
+    "Easily persuaded"
+   ]
+  },
+  {
+   "id": "r02",
+   "word": "malediction",
+   "parts": [
+    {
+     "p": "male",
+     "m": "badly"
+    },
+    {
+     "p": "dict",
+     "m": "say"
+    }
+   ],
+   "meaning": "A curse",
+   "distractors": [
+    "A bad decision",
+    "A formal blessing",
+    "An illness"
+   ]
+  },
+  {
+   "id": "r03",
+   "word": "circumlocution",
+   "parts": [
+    {
+     "p": "circum",
+     "m": "around"
+    },
+    {
+     "p": "locut",
+     "m": "speak"
+    }
+   ],
+   "meaning": "Talking around a point instead of making it",
+   "distractors": [
+    "Speaking very quickly",
+    "A circular argument in logic",
+    "Traveling in a loop"
+   ]
+  },
+  {
+   "id": "r04",
+   "word": "incredulous",
+   "parts": [
+    {
+     "p": "in",
+     "m": "not"
+    },
+    {
+     "p": "cred",
+     "m": "believe"
+    }
+   ],
+   "meaning": "Unwilling or unable to believe something",
+   "distractors": [
+    "Too easily believing things",
+    "Lacking any credit",
+    "Openly dishonest"
+   ]
+  },
+  {
+   "id": "r05",
+   "word": "omniscient",
+   "parts": [
+    {
+     "p": "omni",
+     "m": "all"
+    },
+    {
+     "p": "sci",
+     "m": "know"
+    }
+   ],
+   "meaning": "Knowing everything",
+   "distractors": [
+    "Present everywhere",
+    "All-powerful",
+    "Eating everything"
+   ]
+  },
+  {
+   "id": "r06",
+   "word": "anthropomorphic",
+   "parts": [
+    {
+     "p": "anthropo",
+     "m": "human"
+    },
+    {
+     "p": "morph",
+     "m": "form"
+    }
+   ],
+   "meaning": "Given human form or traits",
+   "distractors": [
+    "Changing shape constantly",
+    "Hating humanity",
+    "Relating to ancient history"
+   ]
+  },
+  {
+   "id": "r07",
+   "word": "misanthrope",
+   "parts": [
+    {
+     "p": "mis",
+     "m": "hate"
+    },
+    {
+     "p": "anthrop",
+     "m": "human"
+    }
+   ],
+   "meaning": "Someone who dislikes people in general",
+   "distractors": [
+    "A collector of rare objects",
+    "A generous donor",
+    "A student of human evolution"
+   ]
+  },
+  {
+   "id": "r08",
+   "word": "synchronous",
+   "parts": [
+    {
+     "p": "syn",
+     "m": "together"
+    },
+    {
+     "p": "chron",
+     "m": "time"
+    }
+   ],
+   "meaning": "Happening at the same time",
+   "distractors": [
+    "Out of order",
+    "Lasting a very long time",
+    "Repeating at intervals"
+   ]
+  },
+  {
+   "id": "r09",
+   "word": "tachycardia",
+   "parts": [
+    {
+     "p": "tachy",
+     "m": "fast"
+    },
+    {
+     "p": "card",
+     "m": "heart"
+    }
+   ],
+   "meaning": "An abnormally fast heartbeat",
+   "distractors": [
+    "A slow heartbeat",
+    "Heart surgery",
+    "A heart that has stopped"
+   ]
+  },
+  {
+   "id": "r10",
+   "word": "euphemism",
+   "parts": [
+    {
+     "p": "eu",
+     "m": "good"
+    },
+    {
+     "p": "pheme",
+     "m": "speech"
+    }
+   ],
+   "meaning": "A mild word used in place of a harsh one",
+   "distractors": [
+    "An exaggeration",
+    "A formal speech of praise",
+    "A happy mood"
+   ]
+  },
+  {
+   "id": "r11",
+   "word": "cacophony",
+   "parts": [
+    {
+     "p": "kakos",
+     "m": "bad"
+    },
+    {
+     "p": "phon",
+     "m": "sound"
+    }
+   ],
+   "meaning": "A harsh, jarring mix of sounds",
+   "distractors": [
+    "A pleasant melody",
+    "Complete silence",
+    "A loud voice"
+   ]
+  },
+  {
+   "id": "r12",
+   "word": "circumspect",
+   "parts": [
+    {
+     "p": "circum",
+     "m": "around"
+    },
+    {
+     "p": "spect",
+     "m": "look"
+    }
+   ],
+   "meaning": "Cautious; looking at all sides before acting",
+   "distractors": [
+    "Suspicious of everyone",
+    "Moving in circles",
+    "Openly confident"
+   ]
+  },
+  {
+   "id": "r13",
+   "word": "ambivalent",
+   "parts": [
+    {
+     "p": "ambi",
+     "m": "both"
+    },
+    {
+     "p": "val",
+     "m": "strength, worth"
+    }
+   ],
+   "meaning": "Having mixed or conflicting feelings",
+   "distractors": [
+    "Using both hands equally",
+    "Completely indifferent",
+    "Strongly committed"
+   ]
+  },
+  {
+   "id": "r14",
+   "word": "equivocal",
+   "parts": [
+    {
+     "p": "equi",
+     "m": "equal"
+    },
+    {
+     "p": "voc",
+     "m": "voice, call"
+    }
+   ],
+   "meaning": "Ambiguous; open to more than one reading",
+   "distractors": [
+    "Perfectly fair",
+    "Loud and clear",
+    "Mathematically equal"
+   ]
+  },
+  {
+   "id": "r15",
+   "word": "loquacious",
+   "parts": [
+    {
+     "p": "loqu",
+     "m": "speak"
+    }
+   ],
+   "meaning": "Very talkative",
+   "distractors": [
+    "Quiet and reserved",
+    "Speaking several languages",
+    "Logical"
+   ]
+  },
+  {
+   "id": "r16",
+   "word": "ventriloquist",
+   "parts": [
+    {
+     "p": "ventri",
+     "m": "belly"
+    },
+    {
+     "p": "loqu",
+     "m": "speak"
+    }
+   ],
+   "meaning": "A performer who makes their voice seem to come from elsewhere",
+   "distractors": [
+    "Someone who speaks to crowds",
+    "A stomach specialist",
+    "A puppet maker"
+   ]
+  },
+  {
+   "id": "r17",
+   "word": "manuscript",
+   "parts": [
+    {
+     "p": "manu",
+     "m": "hand"
+    },
+    {
+     "p": "script",
+     "m": "written"
+    }
+   ],
+   "meaning": "A document written by hand, or an author's draft",
+   "distractors": [
+    "A printed book",
+    "A set of instructions",
+    "A legal contract"
+   ]
+  },
+  {
+   "id": "r18",
+   "word": "xenophobia",
+   "parts": [
+    {
+     "p": "xeno",
+     "m": "foreign, stranger"
+    },
+    {
+     "p": "phob",
+     "m": "fear"
+    }
+   ],
+   "meaning": "Fear or dislike of foreigners",
+   "distractors": [
+    "Fear of heights",
+    "Love of travel",
+    "Fear of crowds"
+   ]
+  },
+  {
+   "id": "r19",
+   "word": "autonomy",
+   "parts": [
+    {
+     "p": "auto",
+     "m": "self"
+    },
+    {
+     "p": "nom",
+     "m": "law"
+    }
+   ],
+   "meaning": "Self-government; independence",
+   "distractors": [
+    "Automatic operation",
+    "Lack of rules",
+    "A study of names"
+   ]
+  },
+  {
+   "id": "r20",
+   "word": "heterodox",
+   "parts": [
+    {
+     "p": "hetero",
+     "m": "other, different"
+    },
+    {
+     "p": "dox",
+     "m": "opinion"
+    }
+   ],
+   "meaning": "Departing from accepted beliefs",
+   "distractors": [
+    "Strictly traditional",
+    "Mixed in composition",
+    "Openly hostile"
+   ]
+  },
+  {
+   "id": "r21",
+   "word": "demagogue",
+   "parts": [
+    {
+     "p": "dem",
+     "m": "people"
+    },
+    {
+     "p": "agog",
+     "m": "leader"
+    }
+   ],
+   "meaning": "A leader who stirs up popular emotion and prejudice",
+   "distractors": [
+    "A respected teacher",
+    "An elected representative",
+    "A public servant"
+   ]
+  },
+  {
+   "id": "r22",
+   "word": "plutocracy",
+   "parts": [
+    {
+     "p": "pluto",
+     "m": "wealth"
+    },
+    {
+     "p": "cracy",
+     "m": "rule"
+    }
+   ],
+   "meaning": "Government by the wealthy",
+   "distractors": [
+    "Government by the old",
+    "Rule by the planets",
+    "Rule by the people"
+   ]
+  },
+  {
+   "id": "r23",
+   "word": "kleptocracy",
+   "parts": [
+    {
+     "p": "klepto",
+     "m": "steal"
+    },
+    {
+     "p": "cracy",
+     "m": "rule"
+    }
+   ],
+   "meaning": "Government by leaders who steal from the state",
+   "distractors": [
+    "Rule by the military",
+    "A government in exile",
+    "A secret government"
+   ]
+  },
+  {
+   "id": "r24",
+   "word": "gerontocracy",
+   "parts": [
+    {
+     "p": "geron",
+     "m": "old man"
+    },
+    {
+     "p": "cracy",
+     "m": "rule"
+    }
+   ],
+   "meaning": "Government by old people",
+   "distractors": [
+    "Government by priests",
+    "Rule by experts",
+    "A youth movement"
+   ]
+  },
+  {
+   "id": "r25",
+   "word": "vociferous",
+   "parts": [
+    {
+     "p": "voc",
+     "m": "voice"
+    },
+    {
+     "p": "fer",
+     "m": "carry"
+    }
+   ],
+   "meaning": "Loudly and forcefully insistent",
+   "distractors": [
+    "Hungry",
+    "Quietly persuasive",
+    "Easily angered"
+   ]
+  },
+  {
+   "id": "r26",
+   "word": "somnambulist",
+   "parts": [
+    {
+     "p": "somn",
+     "m": "sleep"
+    },
+    {
+     "p": "ambul",
+     "m": "walk"
+    }
+   ],
+   "meaning": "A sleepwalker",
+   "distractors": [
+    "A night watchman",
+    "Someone who can't sleep",
+    "A sleep scientist"
+   ]
+  },
+  {
+   "id": "r27",
+   "word": "pedagogy",
+   "parts": [
+    {
+     "p": "ped",
+     "m": "child"
+    },
+    {
+     "p": "agog",
+     "m": "lead"
+    }
+   ],
+   "meaning": "The method and practice of teaching",
+   "distractors": [
+    "The study of feet",
+    "Child psychology",
+    "Formal etiquette"
+   ]
+  },
+  {
+   "id": "r28",
+   "word": "recalcitrant",
+   "parts": [
+    {
+     "p": "re",
+     "m": "back"
+    },
+    {
+     "p": "calcitr",
+     "m": "kick, from calx 'heel'"
+    }
+   ],
+   "meaning": "Stubbornly uncooperative",
+   "distractors": [
+    "Calculating",
+    "Recovering",
+    "Easily calmed"
+   ]
+  },
+  {
+   "id": "r29",
+   "word": "egregious",
+   "parts": [
+    {
+     "p": "e",
+     "m": "out of"
+    },
+    {
+     "p": "greg",
+     "m": "flock"
+    }
+   ],
+   "meaning": "Outstandingly bad; shocking",
+   "distractors": [
+    "Sociable",
+    "Gathered in a group",
+    "Barely noticeable"
+   ]
+  },
+  {
+   "id": "r30",
+   "word": "gregarious",
+   "parts": [
+    {
+     "p": "greg",
+     "m": "flock"
+    }
+   ],
+   "meaning": "Sociable; fond of company",
+   "distractors": [
+    "Greedy",
+    "Shy",
+    "Grumpy"
+   ]
+  },
+  {
+   "id": "r31",
+   "word": "interregnum",
+   "parts": [
+    {
+     "p": "inter",
+     "m": "between"
+    },
+    {
+     "p": "regn",
+     "m": "reign"
+    }
+   ],
+   "meaning": "A gap between two reigns or governments",
+   "distractors": [
+    "A royal decree",
+    "International law",
+    "A long reign"
+   ]
+  },
+  {
+   "id": "r32",
+   "word": "antebellum",
+   "parts": [
+    {
+     "p": "ante",
+     "m": "before"
+    },
+    {
+     "p": "bell",
+     "m": "war"
+    }
+   ],
+   "meaning": "Before a war, especially the American Civil War",
+   "distractors": [
+    "Against war",
+    "After a war",
+    "During a war"
+   ]
+  },
+  {
+   "id": "r33",
+   "word": "belligerent",
+   "parts": [
+    {
+     "p": "belli",
+     "m": "war"
+    },
+    {
+     "p": "ger",
+     "m": "wage"
+    }
+   ],
+   "meaning": "Hostile and aggressive",
+   "distractors": [
+    "Beautiful",
+    "Peace-loving",
+    "Loud"
+   ]
+  },
+  {
+   "id": "r34",
+   "word": "apathy",
+   "parts": [
+    {
+     "p": "a",
+     "m": "without"
+    },
+    {
+     "p": "path",
+     "m": "feeling"
+    }
+   ],
+   "meaning": "Lack of interest or concern",
+   "distractors": [
+    "Deep sympathy",
+    "Physical pain",
+    "A path or route"
+   ]
+  },
+  {
+   "id": "r35",
+   "word": "voracious",
+   "parts": [
+    {
+     "p": "vor",
+     "m": "devour"
+    }
+   ],
+   "meaning": "Having a huge appetite, for food or anything else",
+   "distractors": [
+    "Truthful",
+    "Noisy",
+    "Rapidly spinning"
+   ]
+  },
+  {
+   "id": "r36",
+   "word": "neologism",
+   "parts": [
+    {
+     "p": "neo",
+     "m": "new"
+    },
+    {
+     "p": "log",
+     "m": "word"
+    }
+   ],
+   "meaning": "A newly coined word or expression",
+   "distractors": [
+    "A study of nerves",
+    "A new law",
+    "A young scholar"
+   ]
+  },
+  {
+   "id": "r37",
+   "word": "polyglot",
+   "parts": [
+    {
+     "p": "poly",
+     "m": "many"
+    },
+    {
+     "p": "glot",
+     "m": "tongue"
+    }
+   ],
+   "meaning": "Someone who speaks many languages",
+   "distractors": [
+    "A many-sided shape",
+    "A talkative person",
+    "A collector"
+   ]
+  },
+  {
+   "id": "r38",
+   "word": "hyperbole",
+   "parts": [
+    {
+     "p": "hyper",
+     "m": "beyond"
+    },
+    {
+     "p": "bole",
+     "m": "throw"
+    }
+   ],
+   "meaning": "Deliberate exaggeration",
+   "distractors": [
+    "A curved line",
+    "An overreaction",
+    "Excessive energy"
+   ]
+  },
+  {
+   "id": "r39",
+   "word": "symbiosis",
+   "parts": [
+    {
+     "p": "sym",
+     "m": "together"
+    },
+    {
+     "p": "bio",
+     "m": "life"
+    }
+   ],
+   "meaning": "A close relationship between two organisms that benefits both",
+   "distractors": [
+    "A shared symptom",
+    "A living symbol",
+    "A biography"
+   ]
+  },
+  {
+   "id": "r40",
+   "word": "transcend",
+   "parts": [
+    {
+     "p": "trans",
+     "m": "beyond, across"
+    },
+    {
+     "p": "scend",
+     "m": "climb"
+    }
+   ],
+   "meaning": "To go beyond the limits of something",
+   "distractors": [
+    "To write down",
+    "To descend",
+    "To translate"
+   ]
+  },
+  {
+   "id": "r41",
+   "word": "perfidious",
+   "parts": [
+    {
+     "p": "per",
+     "m": "through, against"
+    },
+    {
+     "p": "fid",
+     "m": "faith"
+    }
+   ],
+   "meaning": "Deceitful and untrustworthy",
+   "distractors": [
+    "Perfectly loyal",
+    "Extremely thorough",
+    "Easily scared"
+   ]
+  },
+  {
+   "id": "r42",
+   "word": "benediction",
+   "parts": [
+    {
+     "p": "bene",
+     "m": "well"
+    },
+    {
+     "p": "dict",
+     "m": "say"
+    }
+   ],
+   "meaning": "A blessing",
+   "distractors": [
+    "A curse",
+    "A formal contract",
+    "A dictionary"
+   ]
+  },
+  {
+   "id": "r43",
+   "word": "hypothermia",
+   "parts": [
+    {
+     "p": "hypo",
+     "m": "under"
+    },
+    {
+     "p": "therm",
+     "m": "heat"
+    }
+   ],
+   "meaning": "Dangerously low body temperature",
+   "distractors": [
+    "A high fever",
+    "A heat stroke",
+    "An imagined illness"
+   ]
+  },
+  {
+   "id": "r44",
+   "word": "telepathy",
+   "parts": [
+    {
+     "p": "tele",
+     "m": "far"
+    },
+    {
+     "p": "path",
+     "m": "feeling"
+    }
+   ],
+   "meaning": "Communication of thoughts without speech",
+   "distractors": [
+    "Long-distance travel",
+    "Strong empathy",
+    "Television broadcasting"
+   ]
+  },
+  {
+   "id": "r45",
+   "word": "chronic",
+   "parts": [
+    {
+     "p": "chron",
+     "m": "time"
+    }
+   ],
+   "meaning": "Persisting for a long time",
+   "distractors": [
+    "Sudden and severe",
+    "Related to color",
+    "Precisely timed"
+   ]
+  }
+ ]
+}

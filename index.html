@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0F1420">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lexis">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>Lexis</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <nav id="nav">
+    <div class="brand">Lexis</div>
+    <button data-view="today" class="on"><span class="ico">✦</span><span>Today</span></button>
+    <button data-view="practice"><span class="ico">◎</span><span>Practice</span></button>
+    <button data-view="browse"><span class="ico">⌕</span><span>Browse</span></button>
+    <button data-view="saved"><span class="ico">♡</span><span>Saved</span></button>
+    <button data-view="settings"><span class="ico">⚙</span><span>Settings</span></button>
+    <div id="syncpill" class="syncpill" title="Sync status"></div>
+  </nav>
+  <main id="main"></main>
+</div>
+<div id="sheet" class="sheet" hidden><div class="sheet-body" id="sheetBody"></div></div>
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

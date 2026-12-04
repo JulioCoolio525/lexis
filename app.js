@@ -59,6 +59,7 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": 
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const pick = a => a[Math.floor(Math.random() * a.length)];
 const word = id => BYID.get(id) || S.custom.find(w => w.id === id);
+const isFresh = w => (w.c || []).includes("Fresh Picks");
 const deckOf = w => TAILORED.find(t => (w.c || []).includes(t[0]))?.[0];
 function toast(msg) { const t = $("#toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, 2200); }
 
@@ -75,11 +76,10 @@ function applyTheme() {
 // ---------- Pool & mastery ----------
 function pool() {
   const lv = new Set(S.levels), cats = new Set(S.categories), learned = new Set(S.learned);
-  const all = WORDS.concat(S.custom);
-  let f = all.filter(w => (!lv.size || lv.has(w.l || "advanced")) && (!cats.size || (w.c || []).some(c => cats.has(c))) && !learned.has(w.id));
-  if (f.length) return f;
-  f = all.filter(w => !lv.size || lv.has(w.l || "advanced"));
-  return f.length ? f : all;
+  const mine = S.custom.filter(w => !learned.has(w.id));
+  let f = WORDS.filter(w => (!lv.size || lv.has(w.l || "advanced")) && (!cats.size || (w.c || []).some(c => cats.has(c))) && !learned.has(w.id));
+  if (!f.length) f = WORDS.filter(w => !lv.size || lv.has(w.l || "advanced"));
+  return (f.length ? f : WORDS).concat(mine);
 }
 function record(key, correct, production, gate = true) {
   const e = S.mastery[key] || { b: 0, d: 0, a: 0, c: 0, p: 0 };
@@ -231,7 +231,7 @@ function cardHTML(w, expanded) {
   const deck = deckOf(w);
   const senses = (w.z || []).slice(0, expanded ? 8 : 3);
   return `<article class="card">
-    ${deck ? `<div class="deck">${esc(deck)}</div>` : ""}
+    ${deck || isFresh(w) ? `<div class="deck">${isFresh(w) ? "Fresh pick" + (deck ? " · " : "") : ""}${esc(deck || "")}</div>` : ""}
     <h2 class="word" style="margin:0">${esc(w.w)}</h2>
     <div class="pos">${esc(w.p)}${w.h && w.h !== w.w ? ` · ${esc(w.h)}` : ""}</div>
     <p class="def">${esc(w.d)}</p>
@@ -319,6 +319,7 @@ const itemHTML = w => `<button class="item" data-act="open" data-id="${w.id}"><s
 function vSaved() {
   const favs = S.favorites.map(word).filter(Boolean);
   const learned = S.learned.map(word).filter(Boolean);
+  const fresh = S.custom.filter(isFresh), mine = S.custom.filter(w => !isFresh(w));
   return `<h1>Saved</h1><p class="lede">${favs.length} saved · ${learned.length} marked known.</p>
     ${favs.length ? `<div class="list">${favs.map(itemHTML).join("")}</div>` : `<div class="empty">Tap ♡ on any word to save it here.</div>`}
     <h2>Your own words</h2>
@@ -328,7 +329,8 @@ function vSaved() {
       <input type="text" name="e" placeholder="Example sentence (optional)" style="width:100%;margin-top:10px">
       <div class="row" style="margin-top:12px"><button class="btn">Add word</button></div>
     </form>
-    ${S.custom.length ? `<div class="list" style="margin-top:12px">${S.custom.map(itemHTML).join("")}</div>` : ""}
+    ${mine.length ? `<div class="list" style="margin-top:12px">${mine.map(itemHTML).join("")}</div>` : ""}
+    ${fresh.length ? `<h2>Fresh picks</h2><p class="small">Added each week from what you've been talking about.</p><div class="list">${fresh.map(itemHTML).join("")}</div>` : ""}
     ${learned.length ? `<h2>Marked known</h2><div class="list">${learned.map(itemHTML).join("")}</div>` : ""}`;
 }
 function vSettings() {
@@ -362,6 +364,13 @@ function blank(sentence, w) {
 }
 function gapQ(t, distract) {
   const s = blank(t.e, t.w); if (!s) return null;
+  if (Array.isArray(t.g)) {
+    // Options a local model checked can't also fill the blank.
+    const v = shuffle(t.g.map(id => BYID.get(id)).filter(Boolean)).slice(0, 3);
+    if (v.length < 3) return null;
+    const o = shuffle([...v.map(w => w.w), t.w]);
+    return { kind: "gap", word: t, label: "Fill the gap", prompt: s, opts: o, ans: o.indexOf(t.w) };
+  }
   const lower = t.w.toLowerCase(), deck = deckOf(t);
   let picks = deck ? shuffle(WORDS.filter(w => w.id !== t.id && w.p === t.p && (w.c || []).includes(deck) && w.w.toLowerCase() !== lower)).slice(0, 3) : [];
   if (picks.length < 3) picks = picks.concat(shuffle(distract.filter(w => w.id !== t.id && w.p === t.p && w.w.toLowerCase() !== lower && !picks.includes(w))).slice(0, 3 - picks.length));
@@ -496,6 +505,24 @@ function feedback(q, correct, extra = "") {
     <div class="next"><button class="btn" data-act="advance" id="adv">Continue</button></div>`;
   $("#adv").focus();
 }
+function aiPrompt(q, text) {
+  if (q.kind === "rewrite") return `Grade my sentence revision strictly.
+
+Original: "${q.item.murky}"
+Writing principle: ${q.pr ? q.pr.title + ". " + q.pr.summary : ""}
+My rewrite: "${text}"
+A strong reference revision: "${q.item.options[0]}"
+
+Answer in four short lines: 1) Meaning kept? (yes/no and what changed) 2) Clearer than the original? Why or why not, against the principle 3) Score out of 5 compared with the reference 4) One concrete improvement.`;
+  return `Grade my vocabulary practice strictly.
+
+Word: ${q.word.w} (${q.word.p})
+Meaning to use: ${q.sense ? q.sense.f + ": " + q.sense.m : q.word.d}
+Task: ${q.scenario}
+My sentence: "${text}"
+
+Answer in three short lines: 1) Verdict: correct, partly correct, or incorrect use of the word 2) Why, judging precision of meaning, grammar and register 3) A stronger version of my sentence.`;
+}
 function selfGrade(q, text) {
   const model = q.kind === "rewrite" ? q.item.options[0] : (q.word.e || "");
   const tip = q.kind === "rewrite" ? (q.item.why || "") : "Check: does the sentence only make sense with this word's meaning, and is the grammar right for its part of speech?";
@@ -503,6 +530,9 @@ function selfGrade(q, text) {
     <p><span class="small">Yours</span><br>${esc(text)}</p>
     ${model ? `<p><span class="small">${q.kind === "rewrite" ? "Strongest revision" : "Model sentence"}</span><br><i>${esc(model)}</i></p>` : ""}
     <p class="small">${esc(tip)}</p>${q.pr ? `<p class="src">${esc(q.pr.title)} · ${esc(q.pr.source)}</p>` : ""}</div>
+    <div class="row" style="margin-top:12px"><span class="small">Get a real grade:</span>
+      <a class="btn ghost" href="https://chatgpt.com/?q=${encodeURIComponent(aiPrompt(q, text))}" target="_blank" rel="noopener">Check with ChatGPT</a>
+      <a class="btn ghost" href="https://claude.ai/new?q=${encodeURIComponent(aiPrompt(q, text))}" target="_blank" rel="noopener">Check with Claude</a></div>
     <div class="next"><button class="btn" data-act="grade" data-ok="1">I nailed it</button><button class="btn ghost" data-act="grade" data-ok="0">Not quite</button></div>
     <p class="small">On your iPhone, Apple's on-device model grades these for you. Here, be honest with yourself.</p>`;
 }

@@ -83,7 +83,7 @@ function pool() {
 }
 function record(key, correct, production, gate = true) {
   const e = S.mastery[key] || { b: 0, d: 0, a: 0, c: 0, p: 0 };
-  e.a++;
+  e.a++; e.s = Date.now();
   if (correct) {
     e.c++; if (production) e.p++;
     const ceil = (!gate || e.p > 0) ? 5 : 3;
@@ -101,6 +101,7 @@ function summary() {
   }
   return { due, learning, familiar, mastered };
 }
+const recentlyDone = (key, hours) => { const e = S.mastery[key]; return !!(e && e.s && Date.now() - e.s < hours * 36e5); };
 const boxLabel = b => b == null ? "New" : b === 5 ? "Mastered" : b >= 3 ? "Familiar" : "Learning";
 function markSeen(w) {
   if (S.history[0] === w.id) return;
@@ -129,7 +130,7 @@ const Sync = (() => {
 
   function snapshot() {
     const o = {};
-    for (const [k, e] of Object.entries(S.mastery)) o["m:" + k] = { b: e.b, d: Math.round(e.d), a: e.a, c: e.c, p: e.p };
+    for (const [k, e] of Object.entries(S.mastery)) o["m:" + k] = { b: e.b, d: Math.round(e.d), a: e.a, c: e.c, p: e.p, s: Math.round(e.s || 0) };
     for (const id of S.favorites) o["f:" + id] = { on: true };
     for (const id of S.learned) o["l:" + id] = { on: true };
     for (const w of S.custom) o["w:" + w.id] = w;
@@ -141,7 +142,7 @@ const Sync = (() => {
 
   function apply(k, v, t) {
     const [kind, id] = [k.slice(0, 1), k.slice(2)];
-    if (kind === "m") S.mastery[id] = { b: v.b | 0, d: +v.d || 0, a: v.a | 0, c: v.c | 0, p: v.p | 0 };
+    if (kind === "m") S.mastery[id] = { b: v.b | 0, d: +v.d || 0, a: v.a | 0, c: v.c | 0, p: v.p | 0, s: +v.s || 0 };
     else if (kind === "f") {
       const n = +id; S.favorites = S.favorites.filter(x => x !== n);
       if (v.on) S.favorites.unshift(n);
@@ -401,9 +402,10 @@ function useQ(w) {
   return { kind: "use", word: w, sense, scenario: sc };
 }
 function prioritized(items, keyf) {
-  const now = Date.now(), due = [], fresh = [], rest = [];
-  for (const it of shuffle(items)) { const e = S.mastery[keyf(it)]; if (!e) fresh.push(it); else if (e.d <= now) due.push(it); else rest.push(it); }
-  return due.concat(fresh, rest);
+  const now = Date.now(), due = [], fresh = [], rest = [], recent = [];
+  for (const it of shuffle(items)) { const k = keyf(it), e = S.mastery[k]; if (recentlyDone(k, 48)) recent.push(it); else if (!e) fresh.push(it); else if (e.d <= now) due.push(it); else rest.push(it); }
+  recent.sort((a, b) => (S.mastery[keyf(a)].s || 0) - (S.mastery[keyf(b)].s || 0));
+  return due.concat(fresh, rest, recent);
 }
 const principle = id => CRAFT.principles.find(p => p.id === id);
 function craftQs(kind, n) {
@@ -418,10 +420,12 @@ function craftQs(kind, n) {
 function candidates(src) {
   let list = [];
   if (src === "smart") {
-    const now = Date.now();
-    list = Object.entries(S.mastery).filter(([k, e]) => /^\d+$/.test(k) && e.d <= now).sort((a, b) => a[1].b - b[1].b).map(([k]) => word(+k)).filter(Boolean);
-    list = list.concat(shuffle([...S.favorites, ...S.history.slice(0, 120)].map(word).filter(w => w && (S.mastery[w.id]?.b ?? 0) < 3)));
-    list = list.concat(shuffle(pool()).slice(0, 250));
+    // A few reviews, a couple of saved words, mostly never-practiced words; nothing from the last 20 hours.
+    const now = Date.now(), recent = id => recentlyDone(String(id), 20);
+    const reviews = Object.entries(S.mastery).filter(([k, e]) => /^\d+$/.test(k) && e.d <= now && !recent(k)).sort((a, b) => a[1].b - b[1].b).map(([k]) => word(+k)).filter(Boolean).slice(0, 4);
+    const saved = shuffle(S.favorites.map(word).filter(w => w && !recent(w.id) && (S.mastery[w.id]?.b ?? 0) < 5)).slice(0, 2);
+    const fresh = shuffle(pool().filter(w => !S.mastery[w.id]));
+    list = shuffle([...reviews, ...saved, ...fresh.slice(0, 10)]).concat(fresh.slice(10, 260), shuffle(pool().filter(w => !recent(w.id))).slice(0, 100));
   } else if (src === "favorites") {
     list = shuffle(S.favorites.map(word).filter(Boolean));
     if (list.length < 10) list = list.concat(shuffle(pool()).slice(0, 250));
@@ -440,7 +444,8 @@ function build(plan, src) {
   for (const [kind, n] of plan) {
     if (GAMES[kind].craft) { steps.push(...craftQs(kind, n)); continue; }
     let srcs = cands;
-    if (kind === "field") srcs = cands.filter(w => (w.z || []).length >= 2).concat(shuffle(WORDS.filter(w => (w.z || []).length >= 2)));
+    if (kind === "field") srcs = cands.filter(w => (w.z || []).length >= 2 && !recentlyDone(String(w.id), 20))
+      .concat(shuffle(WORDS.filter(w => (w.z || []).length >= 2)).sort((a, b) => (S.mastery[a.id]?.s || 0) - (S.mastery[b.id]?.s || 0)));
     let made = 0;
     for (const w of srcs) {
       if (made >= n) break; if (used.has(w.id)) continue;
@@ -530,7 +535,7 @@ function selfGrade(q, text) {
     <p><span class="small">Yours</span><br>${esc(text)}</p>
     ${model ? `<p><span class="small">${q.kind === "rewrite" ? "Strongest revision" : "Model sentence"}</span><br><i>${esc(model)}</i></p>` : ""}
     <p class="small">${esc(tip)}</p>${q.pr ? `<p class="src">${esc(q.pr.title)} · ${esc(q.pr.source)}</p>` : ""}</div>
-    <div class="row" style="margin-top:12px"><span class="small">Get a real grade:</span>
+    <div class="row" style="margin-top:12px"><span class="small">Get a real grade (opens with the prompt filled in, tap send):</span>
       <a class="btn ghost" href="https://chatgpt.com/?q=${encodeURIComponent(aiPrompt(q, text))}" target="_blank" rel="noopener">Check with ChatGPT</a>
       <a class="btn ghost" href="https://claude.ai/new?q=${encodeURIComponent(aiPrompt(q, text))}" target="_blank" rel="noopener">Check with Claude</a></div>
     <div class="next"><button class="btn" data-act="grade" data-ok="1">I nailed it</button><button class="btn ghost" data-act="grade" data-ok="0">Not quite</button></div>
